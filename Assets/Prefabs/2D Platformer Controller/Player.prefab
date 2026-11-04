@@ -50,11 +50,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e82202e10aff63148a2dccf6f1c38562, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  moveSpeed: 4
-  acceleration: 4
-  decelerationMultiplier: 10
+  moveSpeed: 6
+  acceleration: 30
+  decelerationMultiplier: 30
   sprintSpeedMultiplier: 2
-  jumpSpeed: 7
+  jumpSpeed: 8
   numberOfAirJumps: 1
   maxJumpTime: 0.3
   groundLayers:

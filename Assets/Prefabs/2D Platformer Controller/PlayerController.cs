@@ -51,6 +51,8 @@ public class PlayerController : MonoBehaviour
         {
             ResetJumps();
             isWallJumping = false;
+            OnWallTriggerExit(Direction.Left);
+            OnWallTriggerExit(Direction.Right);
         }
 
         if (isWalledLeft || isWalledRight)
@@ -114,6 +116,9 @@ public class PlayerController : MonoBehaviour
     public void OnWallTriggerEnter(Direction direction)
     {
         isWallJumping = false;
+
+        if (isGrounded)
+            return;
 
         switch (direction)
         {

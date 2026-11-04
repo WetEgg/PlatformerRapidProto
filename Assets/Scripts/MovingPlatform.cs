@@ -3,34 +3,34 @@ using UnityEngine;
 
 public class MovingPlatform : MonoBehaviour
 {
-    [SerializeField] private Vector3 startPosition;
-    [SerializeField] private Vector3 endPosition;
-    private Vector3 moveToPosition;
+    [SerializeField] private GameObject startPointCube;
+    [SerializeField] private GameObject endPointCube;
 
     [SerializeField] private float moveTime = 1f;
+
+    [SerializeField] private Rigidbody2D rigidbody;
 
     private float moveTimeCurrent = 0f;
 
     private void Start()
     {
-        moveToPosition = startPosition;
+        transform.position = startPointCube.transform.position;
     }
 
-    void Update()
+    void FixedUpdate()
     {
         if(moveTimeCurrent >= moveTime)
         {
-            if(moveToPosition == startPosition)
-            {
-                moveToPosition = endPosition;
-            }
-            else
-            {
-                moveToPosition = startPosition;
-            }
+            GameObject tempCube = startPointCube;
+            startPointCube = endPointCube;
+            endPointCube = tempCube;
+
+            moveTimeCurrent = 0;
         }
 
-        transform.position = new Vector3(Mathf.Lerp(transform.position.x, moveToPosition.x, moveTime), Mathf.Lerp(transform.position.y, moveToPosition.y, moveTime), 0);
+        float currentLerp = (1 / moveTime) * moveTimeCurrent;
+
+        rigidbody.MovePosition(new Vector3(Mathf.Lerp(startPointCube.transform.position.x, endPointCube.transform.position.x, currentLerp), Mathf.Lerp(startPointCube.transform.position.y, endPointCube.transform.position.y, currentLerp), 0));
         moveTimeCurrent += Time.deltaTime;
     }
 }
