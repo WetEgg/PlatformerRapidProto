@@ -33,4 +33,20 @@ public class MovingPlatform : MonoBehaviour
         rigidbody.MovePosition(new Vector3(Mathf.Lerp(startPointCube.transform.position.x, endPointCube.transform.position.x, currentLerp), Mathf.Lerp(startPointCube.transform.position.y, endPointCube.transform.position.y, currentLerp), 0));
         moveTimeCurrent += Time.deltaTime;
     }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if(collision.gameObject.CompareTag("Player"))
+        {
+            collision.gameObject.transform.parent = transform;
+        }
+    }
+
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            collision.gameObject.transform.parent = null;
+        }
+    }
 }

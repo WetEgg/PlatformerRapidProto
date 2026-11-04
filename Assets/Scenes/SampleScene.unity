@@ -79029,7 +79029,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7755005848885173219, guid: 1b0e2416f15ba9045bd0bcaa42a9a3da, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7755005848885173219, guid: 1b0e2416f15ba9045bd0bcaa42a9a3da, type: 3}
       propertyPath: m_LocalScale.y
@@ -79044,8 +79044,12 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8445708592022082121, guid: 1b0e2416f15ba9045bd0bcaa42a9a3da, type: 3}
+      propertyPath: m_CollisionDetection
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8445708592022082121, guid: 1b0e2416f15ba9045bd0bcaa42a9a3da, type: 3}
       propertyPath: m_UseFullKinematicContacts
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8483574445106252699, guid: 1b0e2416f15ba9045bd0bcaa42a9a3da, type: 3}
       propertyPath: m_Enabled

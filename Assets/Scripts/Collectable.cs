@@ -8,7 +8,7 @@ public class Collectable : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if(other.CompareTag("player"))
+        if(other.CompareTag("Player"))
         {
             GameStateHandler gameStateHandler = other.GetComponent<GameStateHandler>();
             gameStateHandler.UpdateScore(scoreValue);

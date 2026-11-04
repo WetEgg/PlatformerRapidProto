@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using Unity.Android.Gradle;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class GameStateHandler : MonoBehaviour
 {
@@ -39,5 +40,11 @@ public class GameStateHandler : MonoBehaviour
     public void setSpawnPoint(SpawnPoint newSpawnPoint)
     {
         spawnPoint = newSpawnPoint;
+    }
+
+    private void OnRespawn()
+    {
+        spawnAtSpawnPoint();
+        print("respawning");
     }
 }
