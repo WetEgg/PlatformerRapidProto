@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Tilemaps;
 
 public class ParallaxController : MonoBehaviour
 {
@@ -9,7 +10,7 @@ public class ParallaxController : MonoBehaviour
     void Start()
     {
         startpos = transform.position.x;
-        length = GetComponent<SpriteRenderer>().bounds.size.x;
+        length = GetComponent<TilemapRenderer>().bounds.size.x;
     }
 
     void Update()

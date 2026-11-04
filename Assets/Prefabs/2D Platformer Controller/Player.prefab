@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 4075951470360658580}
   - component: {fileID: 947184160753197721}
   - component: {fileID: 6320969559534437424}
+  - component: {fileID: 6460114481330270835}
   m_Layer: 2
   m_Name: Player
   m_TagString: Player
@@ -51,8 +52,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   moveSpeed: 6
-  acceleration: 30
-  decelerationMultiplier: 30
+  acceleration: 25
+  decelerationMultiplier: 25
   sprintSpeedMultiplier: 2
   jumpSpeed: 8
   numberOfAirJumps: 1
@@ -175,7 +176,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 4
 --- !u!70 &6320969559534437424
 CapsuleCollider2D:
@@ -214,6 +215,18 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 1, y: 2}
   m_Direction: 0
+--- !u!114 &6460114481330270835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2232105563604975441}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93a7e364429c2d84a8f9a0d3fb71de91, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameStateHandler
 --- !u!1 &4059665905584626835
 GameObject:
   m_ObjectHideFlags: 0
