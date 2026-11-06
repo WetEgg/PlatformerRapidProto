@@ -4,7 +4,6 @@ public class SpawnPoint : MonoBehaviour
 {
     [SerializeField] public int spawnPointNumber = 0;
 
-
     private void OnTriggerEnter2D(Collider2D collision)
     {
         print("comparing tag");

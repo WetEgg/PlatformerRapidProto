@@ -473,11 +473,17 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &852860540 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4597131898378349728, guid: a4ef22182b85b79449ec680c349aea06, type: 3}
+--- !u!114 &852860542 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 340760577886774719, guid: a4ef22182b85b79449ec680c349aea06, type: 3}
   m_PrefabInstance: {fileID: 2502868253233925294}
   m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93f6b7553eb82f8488c7082bbaca3696, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnPoint
 --- !u!1 &959101221
 GameObject:
   m_ObjectHideFlags: 0
@@ -71753,7 +71759,7 @@ PrefabInstance:
     - target: {fileID: 6460114481330270835, guid: 5cd3159d88fa1e4439c30e031e8550c8, type: 3}
       propertyPath: spawnPoint
       value: 
-      objectReference: {fileID: 852860540}
+      objectReference: {fileID: 852860542}
     - target: {fileID: 8303997382828594638, guid: 5cd3159d88fa1e4439c30e031e8550c8, type: 3}
       propertyPath: moveSpeed
       value: 7

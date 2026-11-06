@@ -10,8 +10,6 @@ public class GameStateHandler : MonoBehaviour
 
     [SerializeField] private SpawnPoint spawnPoint;
 
-    public List<GameObject> levelCheckpoints = new List<GameObject>();
-
     void Start()
     {
         spawnAtSpawnPoint();
