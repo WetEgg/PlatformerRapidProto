@@ -1,0 +1,769 @@
+fileFormatVersion: 2
+guid: e7f0ebbfd50511e47af82fae5dc3096c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -951882478341281988
+    second: minecrafthudsprites_0
+  - first:
+      213: 344925809847318962
+    second: minecrafthudsprites_1
+  - first:
+      213: -4782923389965004615
+    second: minecrafthudsprites_2
+  - first:
+      213: 3595109773239188072
+    second: minecrafthudsprites_3
+  - first:
+      213: 8936988162012687128
+    second: minecrafthudsprites_4
+  - first:
+      213: 2681215240001883142
+    second: minecrafthudsprites_5
+  - first:
+      213: -3526846776479063500
+    second: minecrafthudsprites_6
+  - first:
+      213: 994918135809877492
+    second: minecrafthudsprites_7
+  - first:
+      213: -7447378720117275396
+    second: minecrafthudsprites_8
+  - first:
+      213: -6519977604060682013
+    second: minecrafthudsprites_9
+  - first:
+      213: 7681590266543887626
+    second: minecrafthudsprites_10
+  - first:
+      213: 4473869621657112908
+    second: minecrafthudsprites_11
+  - first:
+      213: -4771185383862147167
+    second: minecrafthudsprites_12
+  - first:
+      213: 8596957815754505732
+    second: minecrafthudsprites_13
+  - first:
+      213: -2099831779605424183
+    second: minecrafthudsprites_14
+  - first:
+      213: -5111835943205670975
+    second: minecrafthudsprites_15
+  - first:
+      213: 3141372111543729744
+    second: minecrafthudsprites_16
+  - first:
+      213: -1351501277066615198
+    second: minecrafthudsprites_17
+  - first:
+      213: 6385589486889381237
+    second: minecrafthudsprites_18
+  - first:
+      213: 2286876991247522022
+    second: minecrafthudsprites_19
+  - first:
+      213: -8362531455331308261
+    second: minecrafthudsprites_20
+  - first:
+      213: 2220149854315533533
+    second: minecrafthudsprites_21
+  - first:
+      213: -6541878004497953429
+    second: minecrafthudsprites_22
+  - first:
+      213: -5040313239927110996
+    second: minecrafthudsprites_23
+  - first:
+      213: 1510670351061033688
+    second: minecrafthudsprites_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: minecrafthudsprites_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 154
+        width: 183
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37ac82edeb3ac2f0800000000000000
+      internalID: -951882478341281988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 243
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b930d1523c69c400800000000000000
+      internalID: 344925809847318962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_2
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 246
+        width: 38
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b09a319484af9db0800000000000000
+      internalID: -4782923389965004615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_3
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 247
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86af4728a4564e130800000000000000
+      internalID: 3595109773239188072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_4
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 247
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b23a6126f860c70800000000000000
+      internalID: 8936988162012687128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_5
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 247
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c0daa1e07953520800000000000000
+      internalID: 2681215240001883142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_6
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 247
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432ebb6fa8f1e0fc0800000000000000
+      internalID: -3526846776479063500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_7
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 247
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f5aa81f5c8aecd00800000000000000
+      internalID: 994918135809877492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_8
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 247
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf44b9f038895a890800000000000000
+      internalID: -7447378720117275396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_9
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 247
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8e576d9e26485a0800000000000000
+      internalID: -6519977604060682013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_10
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 247
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05527b06ad7a9a60800000000000000
+      internalID: 7681590266543887626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_11
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 247
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c419842a7b0661e30800000000000000
+      internalID: 4473869621657112908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_12
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 247
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a76c551c2859cdb0800000000000000
+      internalID: -4771185383862147167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_13
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 247
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40eb015b5978e4770800000000000000
+      internalID: 8596957815754505732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_14
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 247
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7da803f16ebd2e0800000000000000
+      internalID: -2099831779605424183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_15
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 247
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cfe6271b4c1f09b0800000000000000
+      internalID: -5111835943205670975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_16
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 247
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ef1efaa45689b20800000000000000
+      internalID: 3141372111543729744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 143
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26625f2cfb08e3de0800000000000000
+      internalID: -1351501277066615198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_18
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 143
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57da2875ecb2e9850800000000000000
+      internalID: 6385589486889381237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 71
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e89254d18e9cbf10800000000000000
+      internalID: 2286876991247522022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 63
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d62fda2f152fb80800000000000000
+      internalID: -8362531455331308261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 55
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4dc96978e8fce10800000000000000
+      internalID: 2220149854315533533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d45f18d949635a0800000000000000
+      internalID: -6541878004497953429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 39
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2427120d53d0ab0800000000000000
+      internalID: -5040313239927110996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecrafthudsprites_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 21
+        width: 81
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d225bf2eaaf6f410800000000000000
+      internalID: 1510670351061033688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      minecrafthudsprites_0: -951882478341281988
+      minecrafthudsprites_1: 344925809847318962
+      minecrafthudsprites_10: 7681590266543887626
+      minecrafthudsprites_11: 4473869621657112908
+      minecrafthudsprites_12: -4771185383862147167
+      minecrafthudsprites_13: 8596957815754505732
+      minecrafthudsprites_14: -2099831779605424183
+      minecrafthudsprites_15: -5111835943205670975
+      minecrafthudsprites_16: 3141372111543729744
+      minecrafthudsprites_17: -1351501277066615198
+      minecrafthudsprites_18: 6385589486889381237
+      minecrafthudsprites_19: 2286876991247522022
+      minecrafthudsprites_2: -4782923389965004615
+      minecrafthudsprites_20: -8362531455331308261
+      minecrafthudsprites_21: 2220149854315533533
+      minecrafthudsprites_22: -6541878004497953429
+      minecrafthudsprites_23: -5040313239927110996
+      minecrafthudsprites_24: 1510670351061033688
+      minecrafthudsprites_3: 3595109773239188072
+      minecrafthudsprites_4: 8936988162012687128
+      minecrafthudsprites_5: 2681215240001883142
+      minecrafthudsprites_6: -3526846776479063500
+      minecrafthudsprites_7: 994918135809877492
+      minecrafthudsprites_8: -7447378720117275396
+      minecrafthudsprites_9: -6519977604060682013
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

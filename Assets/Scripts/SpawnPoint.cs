@@ -6,18 +6,13 @@ public class SpawnPoint : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        print("comparing tag");
-
         if (collision.CompareTag("Player"))
         {
             GameStateHandler gameStateHandler = collision.GetComponent<GameStateHandler>();
 
-            print("getting state handler");
-
             if (gameStateHandler.getSpawnPointNumber() < spawnPointNumber)
             {
                 gameStateHandler.setSpawnPoint(this);
-                print("updated spawn point");
             }
         }
     }

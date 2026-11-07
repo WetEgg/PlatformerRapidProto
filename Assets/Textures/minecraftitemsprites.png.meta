@@ -1,0 +1,2797 @@
+fileFormatVersion: 2
+guid: 48b683f6687c1d7409b88c95ed1465a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8676683235382915206
+    second: minecraftitemsprites_0
+  - first:
+      213: 7550996211210474197
+    second: minecraftitemsprites_1
+  - first:
+      213: 1003192820742107377
+    second: minecraftitemsprites_2
+  - first:
+      213: -5679309400740242235
+    second: minecraftitemsprites_3
+  - first:
+      213: 7357914758628943885
+    second: minecraftitemsprites_4
+  - first:
+      213: -6950662352497141857
+    second: minecraftitemsprites_5
+  - first:
+      213: -1260399541650499620
+    second: minecraftitemsprites_6
+  - first:
+      213: 3316152628320092258
+    second: minecraftitemsprites_7
+  - first:
+      213: 6426511916756767371
+    second: minecraftitemsprites_8
+  - first:
+      213: -2799434485622092402
+    second: minecraftitemsprites_9
+  - first:
+      213: 9064822841980989842
+    second: minecraftitemsprites_10
+  - first:
+      213: -7340279821649672423
+    second: minecraftitemsprites_11
+  - first:
+      213: -2873937655708540100
+    second: minecraftitemsprites_12
+  - first:
+      213: 5469088005972620689
+    second: minecraftitemsprites_13
+  - first:
+      213: -8135017579992991080
+    second: minecraftitemsprites_14
+  - first:
+      213: 6196336965558231865
+    second: minecraftitemsprites_15
+  - first:
+      213: 4079376368597172465
+    second: minecraftitemsprites_16
+  - first:
+      213: -1515463728494994802
+    second: minecraftitemsprites_17
+  - first:
+      213: 1935193494620661645
+    second: minecraftitemsprites_18
+  - first:
+      213: -384462191520660343
+    second: minecraftitemsprites_19
+  - first:
+      213: 3307248017622486970
+    second: minecraftitemsprites_20
+  - first:
+      213: -6847495171020858622
+    second: minecraftitemsprites_21
+  - first:
+      213: 1874049591750046442
+    second: minecraftitemsprites_22
+  - first:
+      213: -9009919107850872536
+    second: minecraftitemsprites_23
+  - first:
+      213: -8485261434334063429
+    second: minecraftitemsprites_24
+  - first:
+      213: 1835709561375252439
+    second: minecraftitemsprites_25
+  - first:
+      213: -7299782697150444224
+    second: minecraftitemsprites_26
+  - first:
+      213: -7979303294762258732
+    second: minecraftitemsprites_27
+  - first:
+      213: 3450633684816797853
+    second: minecraftitemsprites_28
+  - first:
+      213: -6885358087661608788
+    second: minecraftitemsprites_29
+  - first:
+      213: 8314075372460493747
+    second: minecraftitemsprites_30
+  - first:
+      213: -1886839488846221999
+    second: minecraftitemsprites_31
+  - first:
+      213: -1165016281070667834
+    second: minecraftitemsprites_32
+  - first:
+      213: -5261098205609513955
+    second: minecraftitemsprites_33
+  - first:
+      213: -5544096397556947355
+    second: minecraftitemsprites_34
+  - first:
+      213: -520143035785794638
+    second: minecraftitemsprites_35
+  - first:
+      213: -5756660916305072200
+    second: minecraftitemsprites_36
+  - first:
+      213: 4002250307567757131
+    second: minecraftitemsprites_37
+  - first:
+      213: -8478687683941777990
+    second: minecraftitemsprites_38
+  - first:
+      213: 6979561112612362654
+    second: minecraftitemsprites_39
+  - first:
+      213: -5070012856803473229
+    second: minecraftitemsprites_40
+  - first:
+      213: 1110838276469071916
+    second: minecraftitemsprites_41
+  - first:
+      213: -470859389081989636
+    second: minecraftitemsprites_42
+  - first:
+      213: -8041879549493716601
+    second: minecraftitemsprites_43
+  - first:
+      213: 6696052545136128578
+    second: minecraftitemsprites_44
+  - first:
+      213: -5558553691757277460
+    second: minecraftitemsprites_45
+  - first:
+      213: 7752576459977122243
+    second: minecraftitemsprites_46
+  - first:
+      213: 6122931088021200449
+    second: minecraftitemsprites_47
+  - first:
+      213: -4484287399640382978
+    second: minecraftitemsprites_48
+  - first:
+      213: 7594501746860131936
+    second: minecraftitemsprites_49
+  - first:
+      213: 5706238447076302595
+    second: minecraftitemsprites_50
+  - first:
+      213: 6566064835510110631
+    second: minecraftitemsprites_51
+  - first:
+      213: 5038440937507699413
+    second: minecraftitemsprites_52
+  - first:
+      213: 1323453109432046936
+    second: minecraftitemsprites_53
+  - first:
+      213: -7324665603508351092
+    second: minecraftitemsprites_54
+  - first:
+      213: 8865307626354271866
+    second: minecraftitemsprites_55
+  - first:
+      213: 158606468652891416
+    second: minecraftitemsprites_56
+  - first:
+      213: 2033134689676117260
+    second: minecraftitemsprites_57
+  - first:
+      213: 3280029187725549966
+    second: minecraftitemsprites_58
+  - first:
+      213: -7760084422014220369
+    second: minecraftitemsprites_59
+  - first:
+      213: 671176201065072022
+    second: minecraftitemsprites_60
+  - first:
+      213: 407742990942271598
+    second: minecraftitemsprites_61
+  - first:
+      213: 3629440922944056230
+    second: minecraftitemsprites_62
+  - first:
+      213: 7346869011128718275
+    second: minecraftitemsprites_63
+  - first:
+      213: -2299534875051023889
+    second: minecraftitemsprites_64
+  - first:
+      213: -7463420539401761022
+    second: minecraftitemsprites_65
+  - first:
+      213: 4597117309274782491
+    second: minecraftitemsprites_66
+  - first:
+      213: 8200817610605078166
+    second: minecraftitemsprites_67
+  - first:
+      213: -4699159724526231897
+    second: minecraftitemsprites_68
+  - first:
+      213: -5751864429891104765
+    second: minecraftitemsprites_69
+  - first:
+      213: 5238893658279452769
+    second: minecraftitemsprites_70
+  - first:
+      213: -7099771037663210438
+    second: minecraftitemsprites_71
+  - first:
+      213: 90251378753370642
+    second: minecraftitemsprites_72
+  - first:
+      213: -6504930124730465251
+    second: minecraftitemsprites_73
+  - first:
+      213: 2219030061108614455
+    second: minecraftitemsprites_74
+  - first:
+      213: -852794341445598299
+    second: minecraftitemsprites_75
+  - first:
+      213: 4677884537425731406
+    second: minecraftitemsprites_76
+  - first:
+      213: -1613926744058567538
+    second: minecraftitemsprites_77
+  - first:
+      213: 225066674813917265
+    second: minecraftitemsprites_78
+  - first:
+      213: -8098243433377549780
+    second: minecraftitemsprites_79
+  - first:
+      213: 219350116219263107
+    second: minecraftitemsprites_80
+  - first:
+      213: -4865700865537075010
+    second: minecraftitemsprites_81
+  - first:
+      213: 2388009981875131809
+    second: minecraftitemsprites_82
+  - first:
+      213: 6085659404091804674
+    second: minecraftitemsprites_83
+  - first:
+      213: 7201747789082459538
+    second: minecraftitemsprites_84
+  - first:
+      213: -4009240853395944891
+    second: minecraftitemsprites_85
+  - first:
+      213: 9119676016292236992
+    second: minecraftitemsprites_86
+  - first:
+      213: 5793247837192177600
+    second: minecraftitemsprites_87
+  - first:
+      213: 344156335064243173
+    second: minecraftitemsprites_88
+  - first:
+      213: 1032926770885041037
+    second: minecraftitemsprites_89
+  - first:
+      213: 1672638611885611181
+    second: minecraftitemsprites_90
+  - first:
+      213: 2603710065550542179
+    second: minecraftitemsprites_91
+  - first:
+      213: -1727271658397507319
+    second: minecraftitemsprites_92
+  - first:
+      213: -5312911209229403331
+    second: minecraftitemsprites_93
+  - first:
+      213: 4248999196264471033
+    second: minecraftitemsprites_94
+  - first:
+      213: 7381292611455808459
+    second: minecraftitemsprites_95
+  - first:
+      213: -1508982542916542564
+    second: minecraftitemsprites_96
+  - first:
+      213: -164907155157343182
+    second: minecraftitemsprites_97
+  - first:
+      213: -8753306919842788302
+    second: minecraftitemsprites_98
+  - first:
+      213: -6057756499449873940
+    second: minecraftitemsprites_99
+  - first:
+      213: 5793405488910597392
+    second: minecraftitemsprites_100
+  - first:
+      213: -7754593815422851649
+    second: minecraftitemsprites_101
+  - first:
+      213: 8856821932932899615
+    second: minecraftitemsprites_102
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: minecraftitemsprites_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 243
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680f5997e65c96870800000000000000
+      internalID: 8676683235382915206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 243
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d255851c078ac860800000000000000
+      internalID: 7550996211210474197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_2
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 243
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f03e892e8e0ced00800000000000000
+      internalID: 1003192820742107377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_3
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 243
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc5757b03a0f21b0800000000000000
+      internalID: -5679309400740242235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_4
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 243
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08aea33d709c1660800000000000000
+      internalID: 7357914758628943885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_5
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 244
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f971ab5aa694a8f90800000000000000
+      internalID: -6950662352497141857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_6
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 239
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd75bd47b49228ee0800000000000000
+      internalID: -1260399541650499620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_7
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 240
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2604ff7ee37550e20800000000000000
+      internalID: 3316152628320092258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_8
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 240
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b821a170a8e8f2950800000000000000
+      internalID: 6426511916756767371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_9
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 240
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d4488da296629d0800000000000000
+      internalID: -2799434485622092402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_10
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 239
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291bf18e858bccd70800000000000000
+      internalID: 9064822841980989842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_11
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 239
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9178a968466122a90800000000000000
+      internalID: -7340279821649672423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_12
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 240
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33afdccde8bd18d0800000000000000
+      internalID: -2873937655708540100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_13
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 241
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195f851a09a16eb40800000000000000
+      internalID: 5469088005972620689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_14
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 241
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ab5f6bc9c9a1f80800000000000000
+      internalID: -8135017579992991080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93368bcf3afcdf550800000000000000
+      internalID: 6196336965558231865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_16
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 224
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f08b5b913bdc9830800000000000000
+      internalID: 4079376368597172465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_17
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 224
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a1119a4cdf7fae0800000000000000
+      internalID: -1515463728494994802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_18
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 224
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87e282fa303bda10800000000000000
+      internalID: 1935193494620661645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_19
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 224
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984c7dc7cad1aaaf0800000000000000
+      internalID: -384462191520660343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_20
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 223
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abfc08aac84b5ed20800000000000000
+      internalID: 3307248017622486970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_21
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 225
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b591aeb6fc8f0a0800000000000000
+      internalID: -6847495171020858622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_22
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 225
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae23abfac26f10a10800000000000000
+      internalID: 1874049591750046442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_23
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 223
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8295b89de4656f280800000000000000
+      internalID: -9009919107850872536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_24
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 224
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb4523caeab4e3a80800000000000000
+      internalID: -8485261434334063429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_25
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 224
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df5f8cbe10c97910800000000000000
+      internalID: 1835709561375252439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_26
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 225
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d0ec61056f1ba90800000000000000
+      internalID: -7299782697150444224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_27
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 224
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de6798fde1d34190800000000000000
+      internalID: -7979303294762258732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_28
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 208
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90a089dd0d13ef20800000000000000
+      internalID: 3450633684816797853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_29
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 208
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca02199ac4b4270a0800000000000000
+      internalID: -6885358087661608788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_30
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 208
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbc45b5087816370800000000000000
+      internalID: 8314075372460493747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_31
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 208
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d24275b7990d5e0800000000000000
+      internalID: -1886839488846221999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_32
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 208
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c77c396dd705dfe0800000000000000
+      internalID: -1165016281070667834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_33
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 208
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c23367e03dcf6b0800000000000000
+      internalID: -5261098205609513955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_34
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 208
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566681743b96f03b0800000000000000
+      internalID: -5544096397556947355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_35
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 209
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb289f2aa418c8f0800000000000000
+      internalID: -520143035785794638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_36
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 209
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bfe24f856b3c10b0800000000000000
+      internalID: -5756660916305072200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_37
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4726cc2379da8730800000000000000
+      internalID: 4002250307567757131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_38
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 207
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abdbb253976a55a80800000000000000
+      internalID: -8478687683941777990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_39
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 207
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99d3654ad16cd060800000000000000
+      internalID: 6979561112612362654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_40
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 207
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8c0973b22b3a9b0800000000000000
+      internalID: -5070012856803473229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_41
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 208
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20a8d7e68d7a6f00800000000000000
+      internalID: 1110838276469071916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 194
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd4c9e51eb2779f0800000000000000
+      internalID: -470859389081989636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_43
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 194
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789d2fd4821856090800000000000000
+      internalID: -8041879549493716601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_44
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 194
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242703600582dec50800000000000000
+      internalID: 6696052545136128578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_45
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 194
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee0fd92edc0cd2b0800000000000000
+      internalID: -5558553691757277460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_46
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 194
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1edf6273fa69b60800000000000000
+      internalID: 7752576459977122243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_47
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 194
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e13b5426509f450800000000000000
+      internalID: 6122931088021200449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_48
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 194
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef1cca96e5c94c1c0800000000000000
+      internalID: -4484287399640382978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_49
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 194
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0668ea3f917156960800000000000000
+      internalID: 7594501746860131936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_50
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 194
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30fd8a972a1a03f40800000000000000
+      internalID: 5706238447076302595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_51
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 194
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a983cced295f1b50800000000000000
+      internalID: 6566064835510110631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_52
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 192
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dabeed76532ce540800000000000000
+      internalID: 5038440937507699413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_53
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 193
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85555905799dd5210800000000000000
+      internalID: 1323453109432046936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_54
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 192
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fcc5cf07f895a90800000000000000
+      internalID: -7324665603508351092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_55
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 193
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a766865d056e70b70800000000000000
+      internalID: 8865307626354271866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_56
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 193
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d722f2ebb733200800000000000000
+      internalID: 158606468652891416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_57
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 193
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c054bae6a35273c10800000000000000
+      internalID: 2033134689676117260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_58
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 192
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e816b4bfa21058d20800000000000000
+      internalID: 3280029187725549966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_59
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 194
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7ccc63554ae4490800000000000000
+      internalID: -7760084422014220369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_60
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 194
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6950e26e23f705900800000000000000
+      internalID: 671176201065072022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_61
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 175
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68f4c6071898a500800000000000000
+      internalID: 407742990942271598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_62
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 175
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aba8513a4d5e5230800000000000000
+      internalID: 3629440922944056230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_63
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 175
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c317a3b07255f560800000000000000
+      internalID: 7346869011128718275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_64
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 175
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe126ffe6396610e0800000000000000
+      internalID: -2299534875051023889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_65
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 175
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f8a93ff8a9c6890800000000000000
+      internalID: -7463420539401761022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_66
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 176
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b7f1216dd3ccf30800000000000000
+      internalID: 4597117309274782491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_67
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 178
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69622e3ca282fc170800000000000000
+      internalID: 8200817610605078166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_68
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 178
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae9ac4b02b39ceb0800000000000000
+      internalID: -4699159724526231897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_69
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 176
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300d22496c54d20b0800000000000000
+      internalID: -5751864429891104765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_70
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 176
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1602bcd760a44b840800000000000000
+      internalID: 5238893658279452769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_71
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 176
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a345a718bdb887d90800000000000000
+      internalID: -7099771037663210438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_72
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 176
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a751b9623a04100800000000000000
+      internalID: 90251378753370642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_73
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 160
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1404b22488d9b5a0800000000000000
+      internalID: -6504930124730465251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_74
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 160
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735da4a65149bce10800000000000000
+      internalID: 2219030061108614455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_75
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 160
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a30ca390144a24f0800000000000000
+      internalID: -852794341445598299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_76
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 160
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f9d89c33f2be040800000000000000
+      internalID: 4677884537425731406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_77
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 160
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84e2ee5d2e2a99e0800000000000000
+      internalID: -1613926744058567538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_78
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 160
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158df03c2f89f1300800000000000000
+      internalID: 225066674813917265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_79
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 144
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2234e0f0824d9f80800000000000000
+      internalID: -8098243433377549780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_80
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 160
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38890beb4c94b0300800000000000000
+      internalID: 219350116219263107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_81
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 144
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb81a56a7de897cb0800000000000000
+      internalID: -4865700865537075010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_82
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 128
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a511c12d6ae32120800000000000000
+      internalID: 2388009981875131809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_83
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 144
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c48ec1cfa947450800000000000000
+      internalID: 6085659404091804674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_84
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 128
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29df63a257fb1f360800000000000000
+      internalID: 7201747789082459538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_85
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 144
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ac95a8fa05c58c0800000000000000
+      internalID: -4009240853395944891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_86
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 128
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce8fb9c4099f8e70800000000000000
+      internalID: 9119676016292236992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_87
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 144
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7c3a7c630c56050800000000000000
+      internalID: 5793247837192177600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_88
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 128
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb54b20d50b6c400800000000000000
+      internalID: 344156335064243173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_89
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 144
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b1899ec61b55e00800000000000000
+      internalID: 1032926770885041037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_90
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 128
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da85b0b94f7663710800000000000000
+      internalID: 1672638611885611181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_91
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 143
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365cf33728c322420800000000000000
+      internalID: 2603710065550542179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_92
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 112
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901ed92049f7708e0800000000000000
+      internalID: -1727271658397507319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_93
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 112
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bb0ba776fb446b0800000000000000
+      internalID: -5312911209229403331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_94
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 112
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f99340c14a77fa30800000000000000
+      internalID: 4248999196264471033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_95
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 112
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3f909b58e9f6660800000000000000
+      internalID: 7381292611455808459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_96
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 112
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f91354f540f0be0800000000000000
+      internalID: -1508982542916542564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_97
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2342debe0d126bdf0800000000000000
+      internalID: -164907155157343182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_98
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 96
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c4dc0cbb1068680800000000000000
+      internalID: -8753306919842788302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_99
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 113
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9f9722f868eeba0800000000000000
+      internalID: -6057756499449873940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_100
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 80
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d705ee89f466050800000000000000
+      internalID: 5793405488910597392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_101
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5a74ea206226490800000000000000
+      internalID: -7754593815422851649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraftitemsprites_102
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13aa5f5f90c9ea70800000000000000
+      internalID: 8856821932932899615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      minecraftitemsprites_0: 8676683235382915206
+      minecraftitemsprites_1: 7550996211210474197
+      minecraftitemsprites_10: 9064822841980989842
+      minecraftitemsprites_100: 5793405488910597392
+      minecraftitemsprites_101: -7754593815422851649
+      minecraftitemsprites_102: 8856821932932899615
+      minecraftitemsprites_11: -7340279821649672423
+      minecraftitemsprites_12: -2873937655708540100
+      minecraftitemsprites_13: 5469088005972620689
+      minecraftitemsprites_14: -8135017579992991080
+      minecraftitemsprites_15: 6196336965558231865
+      minecraftitemsprites_16: 4079376368597172465
+      minecraftitemsprites_17: -1515463728494994802
+      minecraftitemsprites_18: 1935193494620661645
+      minecraftitemsprites_19: -384462191520660343
+      minecraftitemsprites_2: 1003192820742107377
+      minecraftitemsprites_20: 3307248017622486970
+      minecraftitemsprites_21: -6847495171020858622
+      minecraftitemsprites_22: 1874049591750046442
+      minecraftitemsprites_23: -9009919107850872536
+      minecraftitemsprites_24: -8485261434334063429
+      minecraftitemsprites_25: 1835709561375252439
+      minecraftitemsprites_26: -7299782697150444224
+      minecraftitemsprites_27: -7979303294762258732
+      minecraftitemsprites_28: 3450633684816797853
+      minecraftitemsprites_29: -6885358087661608788
+      minecraftitemsprites_3: -5679309400740242235
+      minecraftitemsprites_30: 8314075372460493747
+      minecraftitemsprites_31: -1886839488846221999
+      minecraftitemsprites_32: -1165016281070667834
+      minecraftitemsprites_33: -5261098205609513955
+      minecraftitemsprites_34: -5544096397556947355
+      minecraftitemsprites_35: -520143035785794638
+      minecraftitemsprites_36: -5756660916305072200
+      minecraftitemsprites_37: 4002250307567757131
+      minecraftitemsprites_38: -8478687683941777990
+      minecraftitemsprites_39: 6979561112612362654
+      minecraftitemsprites_4: 7357914758628943885
+      minecraftitemsprites_40: -5070012856803473229
+      minecraftitemsprites_41: 1110838276469071916
+      minecraftitemsprites_42: -470859389081989636
+      minecraftitemsprites_43: -8041879549493716601
+      minecraftitemsprites_44: 6696052545136128578
+      minecraftitemsprites_45: -5558553691757277460
+      minecraftitemsprites_46: 7752576459977122243
+      minecraftitemsprites_47: 6122931088021200449
+      minecraftitemsprites_48: -4484287399640382978
+      minecraftitemsprites_49: 7594501746860131936
+      minecraftitemsprites_5: -6950662352497141857
+      minecraftitemsprites_50: 5706238447076302595
+      minecraftitemsprites_51: 6566064835510110631
+      minecraftitemsprites_52: 5038440937507699413
+      minecraftitemsprites_53: 1323453109432046936
+      minecraftitemsprites_54: -7324665603508351092
+      minecraftitemsprites_55: 8865307626354271866
+      minecraftitemsprites_56: 158606468652891416
+      minecraftitemsprites_57: 2033134689676117260
+      minecraftitemsprites_58: 3280029187725549966
+      minecraftitemsprites_59: -7760084422014220369
+      minecraftitemsprites_6: -1260399541650499620
+      minecraftitemsprites_60: 671176201065072022
+      minecraftitemsprites_61: 407742990942271598
+      minecraftitemsprites_62: 3629440922944056230
+      minecraftitemsprites_63: 7346869011128718275
+      minecraftitemsprites_64: -2299534875051023889
+      minecraftitemsprites_65: -7463420539401761022
+      minecraftitemsprites_66: 4597117309274782491
+      minecraftitemsprites_67: 8200817610605078166
+      minecraftitemsprites_68: -4699159724526231897
+      minecraftitemsprites_69: -5751864429891104765
+      minecraftitemsprites_7: 3316152628320092258
+      minecraftitemsprites_70: 5238893658279452769
+      minecraftitemsprites_71: -7099771037663210438
+      minecraftitemsprites_72: 90251378753370642
+      minecraftitemsprites_73: -6504930124730465251
+      minecraftitemsprites_74: 2219030061108614455
+      minecraftitemsprites_75: -852794341445598299
+      minecraftitemsprites_76: 4677884537425731406
+      minecraftitemsprites_77: -1613926744058567538
+      minecraftitemsprites_78: 225066674813917265
+      minecraftitemsprites_79: -8098243433377549780
+      minecraftitemsprites_8: 6426511916756767371
+      minecraftitemsprites_80: 219350116219263107
+      minecraftitemsprites_81: -4865700865537075010
+      minecraftitemsprites_82: 2388009981875131809
+      minecraftitemsprites_83: 6085659404091804674
+      minecraftitemsprites_84: 7201747789082459538
+      minecraftitemsprites_85: -4009240853395944891
+      minecraftitemsprites_86: 9119676016292236992
+      minecraftitemsprites_87: 5793247837192177600
+      minecraftitemsprites_88: 344156335064243173
+      minecraftitemsprites_89: 1032926770885041037
+      minecraftitemsprites_9: -2799434485622092402
+      minecraftitemsprites_90: 1672638611885611181
+      minecraftitemsprites_91: 2603710065550542179
+      minecraftitemsprites_92: -1727271658397507319
+      minecraftitemsprites_93: -5312911209229403331
+      minecraftitemsprites_94: 4248999196264471033
+      minecraftitemsprites_95: 7381292611455808459
+      minecraftitemsprites_96: -1508982542916542564
+      minecraftitemsprites_97: -164907155157343182
+      minecraftitemsprites_98: -8753306919842788302
+      minecraftitemsprites_99: -6057756499449873940
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

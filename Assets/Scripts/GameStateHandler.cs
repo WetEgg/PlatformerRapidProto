@@ -1,8 +1,4 @@
-using System;
-using System.Collections.Generic;
-using Unity.Android.Gradle;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class GameStateHandler : MonoBehaviour
 {
@@ -18,6 +14,9 @@ public class GameStateHandler : MonoBehaviour
     public void UpdateScore(int scoreChange) //Can pass positive or negative value to add or remove score
     {
         score += scoreChange;
+
+        HUD hud = gameObject.GetComponent<HUD>();
+        hud.UpdateScoreHUD(score);
     }
 
     public void UpdateDiamonds(int diamondsChange)
