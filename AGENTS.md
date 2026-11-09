@@ -2,7 +2,7 @@
 - Project name: PlatformerRapidProto
 - Unity version: Unity 6000.6.4f1
 - Active game object:
-  - Name: Background
+  - Name: DamageObject
   - Tag: Untagged
   - Layer: Default
 <!-- UNITY CODE ASSIST INSTRUCTIONS END -->
