@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class DamageObject : MonoBehaviour
 {
-    [SerializeField] int damage;
+    [SerializeField] int damage = 1;
 
     [SerializeField] float bounceVelocityX = 0f;
     [SerializeField] float bounceVelocityY = 1f;
@@ -18,7 +18,8 @@ public class DamageObject : MonoBehaviour
 
             if(goToCheckpointOnDamage)
             {
-
+                GameStateHandler gameStateHandler = collision.GetComponent<GameStateHandler>();
+                gameStateHandler.spawnAtSpawnPoint();
             }
             else
             {

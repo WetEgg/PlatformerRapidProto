@@ -76,6 +76,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: HeartCollectable Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 5471889413238438370, guid: aac7b2be3231f114fa6490c00ec994aa, type: 3}
+      propertyPath: m_Layer
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

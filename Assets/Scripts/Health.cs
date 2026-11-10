@@ -1,15 +1,22 @@
 using NUnit.Framework.Internal;
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public class Health : MonoBehaviour
 {
     [SerializeField] private int health;
     [SerializeField] private int maxHealth = 3;
     
+    private bool isInvulnerable = false;
+
     [SerializeField] private float invulnerabilityTime = 1;
     private float invulnerabilityTimeCurrent = 0;
 
-    private bool isInvulnerable = false;
+    private bool invulnerabilityFlashing = false;
+    [SerializeField] private float invulnerabilityFlashingInterval = 0.1f;
+    private float invulnerabilityFlashingNextUpdate;
+
+    [SerializeField] SpriteRenderer spriteRenderer;
 
     private void Start()
     {
@@ -24,15 +31,33 @@ public class Health : MonoBehaviour
 
     private void Update()
     {
-        if (invulnerabilityTimeCurrent > 0)
+        if (isInvulnerable)
         {
             invulnerabilityTimeCurrent -= Time.deltaTime;
-        }
-        else
-        {
-            if(isInvulnerable)
+
+            if(invulnerabilityTimeCurrent <= invulnerabilityFlashingNextUpdate)
+            {
+                invulnerabilityFlashingNextUpdate -= invulnerabilityFlashingInterval;
+
+                Color color = spriteRenderer.color;
+                color.a = invulnerabilityFlashing ? 1 : 0;
+
+                spriteRenderer.enabled = invulnerabilityFlashing;
+                spriteRenderer.color = color;
+
+                invulnerabilityFlashing = invulnerabilityFlashing ? false : true;
+            }
+
+            if(invulnerabilityTimeCurrent <= 0)
             {
                 isInvulnerable = false;
+                invulnerabilityFlashing = false;
+
+                Color color = spriteRenderer.color;
+                color.a = 1;
+
+                spriteRenderer.enabled = true;
+                spriteRenderer.color = color;
             }
         }
     }
@@ -92,6 +117,7 @@ public class Health : MonoBehaviour
 
         isInvulnerable = true;
         invulnerabilityTimeCurrent = invulnerabilityTime;
+        invulnerabilityFlashingNextUpdate = invulnerabilityTimeCurrent - invulnerabilityFlashingInterval;
     }
 
     public bool GetInvulnerable()

@@ -89,6 +89,7 @@ GameObject:
   - component: {fileID: 6320969559534437424}
   - component: {fileID: 6460114481330270835}
   - component: {fileID: 6061369067753292931}
+  - component: {fileID: 613666370432338056}
   m_Layer: 2
   m_Name: Player
   m_TagString: Player
@@ -319,6 +320,23 @@ MonoBehaviour:
   heartContainer2: {fileID: 2533854514529590408}
   heartContainer3: {fileID: 7053161581868100906}
   scoreText: {fileID: 841647878097249983}
+  scoreTextLength: 5
+--- !u!114 &613666370432338056
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2232105563604975441}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6613b95b0eb07d4584cceffd666d21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  health: 0
+  maxHealth: 3
+  invulnerabilityTime: 1
+  spriteRenderer: {fileID: 7252790043818942380}
 --- !u!1 &4059665905584626835
 GameObject:
   m_ObjectHideFlags: 0

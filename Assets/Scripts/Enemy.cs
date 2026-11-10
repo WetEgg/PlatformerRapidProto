@@ -27,7 +27,7 @@ public class Enemy : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if(collision.CompareTag("Player"))
+        if(collision.CompareTag("Player") && collision.transform.position.y > gameObject.transform.position.y)
         {
             Rigidbody2D rb = collision.GetComponent<Rigidbody2D>(); 
             rb.linearVelocityY = collision.GetComponent<PlayerController>().jumpSpeed;
