@@ -11,6 +11,8 @@ public class HUD : MonoBehaviour
     [SerializeField] private TextMeshProUGUI scoreText;
     [SerializeField] private int scoreTextLength = 5;
 
+    [SerializeField] private TextMeshProUGUI diamondsText;
+
     public void UpdateScoreHUD(int score)
     {
         string newScoreText = score.ToString();
@@ -32,6 +34,14 @@ public class HUD : MonoBehaviour
     {
         switch(health)
         {
+            case 0:
+            {
+                heartContainer1.enabled = false;
+                heartContainer2.enabled = false;
+                heartContainer3.enabled = false;
+
+                break;
+            }
             case 1:
             {
                 heartContainer1.enabled = true;
@@ -57,5 +67,10 @@ public class HUD : MonoBehaviour
                 break;
             }
         }
+    }
+
+    public void UpdateDiamondsHUD(int diamonds)
+    {
+        diamondsText.text = ": " + diamonds;
     }
 }

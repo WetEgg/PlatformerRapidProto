@@ -113,6 +113,7 @@ MonoBehaviour:
   health: 0
   maxHealth: 1
   invulnerabilityTime: 1
+  invulnerabilityFlashingInterval: 0.1
   spriteRenderer: {fileID: 0}
 --- !u!61 &6669317704536032953
 BoxCollider2D:
@@ -188,15 +189,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
-      propertyPath: m_LocalPosition.x
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.05
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalPosition.z
@@ -266,7 +267,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.9
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalScale.y
@@ -278,7 +279,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.5
+      value: -0.4
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalPosition.z
@@ -314,11 +315,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6498773614888202247, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: bounceVelocityX
-      value: -1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6498773614888202247, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: bounceVelocityY
-      value: 0.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6498773614888202247, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: goToCheckpointOnDamage
@@ -352,15 +353,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.5
+      value: -0.4
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.05
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalPosition.z

@@ -13,20 +13,31 @@ public class Collectable : MonoBehaviour
         if(other.CompareTag("Player"))
         {
             GameStateHandler gameStateHandler = other.GetComponent<GameStateHandler>();
-            gameStateHandler.UpdateScore(scoreValue);
+            bool shouldCollect = false;
 
             if(isDiamond)
             {
                 gameStateHandler.UpdateDiamonds(diamondValue);
+                shouldCollect = true;
             }
 
             if(isHealing)
             {
                 Health health = other.GetComponent<Health>();
-                health.Heal(healingValue);
+
+                if (health.GetHealth() < health.GetMaxHealth())
+                {
+                    shouldCollect = true;
+                    health.Heal(healingValue);
+                }
             }
 
-            Destroy(gameObject);
+            if(shouldCollect)
+            {
+                gameStateHandler.UpdateScore(scoreValue);
+
+                Destroy(gameObject);
+            }
         }
     }
 }

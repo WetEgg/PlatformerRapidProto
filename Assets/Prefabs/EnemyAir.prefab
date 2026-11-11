@@ -1,5 +1,89 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5429390654958966180
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1148506728014777905}
+  - component: {fileID: 287386365089726236}
+  - component: {fileID: 8008146712676494527}
+  m_Layer: 0
+  m_Name: ProjectileAttack
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1148506728014777905
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5429390654958966180}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8628162618998240917}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!58 &287386365089726236
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5429390654958966180}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 4
+--- !u!114 &8008146712676494527
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5429390654958966180}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de094c75c3b58b540a3ac98261beefa8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectileAttack
+  projectilePrefab: {fileID: 6241680378520072694, guid: 51d5cf32f9cb01341ace4a9d2afdd3cf, type: 3}
+  projectileSpeed: 5
+  projectileAttackInterval: 2
 --- !u!1 &7413260115847960313
 GameObject:
   m_ObjectHideFlags: 0
@@ -36,6 +120,7 @@ Transform:
   - {fileID: 3483826498306978298}
   - {fileID: 1024082818312510388}
   - {fileID: 419354930936357534}
+  - {fileID: 1148506728014777905}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &5672711713768871311
@@ -175,6 +260,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   patrolPoints: []
   movementSpeed: 5
+  scoreValue: 100
 --- !u!1001 &1322944492960354659
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -189,15 +275,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
-      propertyPath: m_LocalPosition.x
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.05
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalPosition.z
@@ -267,7 +353,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.9
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalScale.y
@@ -315,11 +401,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6498773614888202247, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: bounceVelocityX
-      value: -1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6498773614888202247, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: bounceVelocityY
-      value: 0.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6498773614888202247, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: goToCheckpointOnDamage
@@ -353,15 +439,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.5
+      value: -0.4
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.05
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1697243633720439805, guid: 04f12da36b102b84faf32818d3adb1cc, type: 3}
       propertyPath: m_LocalPosition.z

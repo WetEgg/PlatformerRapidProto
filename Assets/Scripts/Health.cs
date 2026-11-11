@@ -1,5 +1,7 @@
 using NUnit.Framework.Internal;
+using Unity.VectorGraphics;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
 
 public class Health : MonoBehaviour
@@ -64,7 +66,7 @@ public class Health : MonoBehaviour
 
     public void Heal(int healthToHeal)
     {
-        if(healthToHeal > 0)
+        if(healthToHeal <= 0)
         {
             print("health cannot be negative or zero!");
             return;
@@ -85,11 +87,15 @@ public class Health : MonoBehaviour
         return health;
     }
 
+    public int GetMaxHealth()
+    {
+        return maxHealth;
+    }
+
     public void TakeDamage(int damage)
     {
         if(isInvulnerable)
         {
-            print("iframes");
             return;
         }
 
@@ -106,6 +112,12 @@ public class Health : MonoBehaviour
         {
             HUD hud = gameObject.GetComponent<HUD>();
             hud.UpdateHealthHUD(health);
+
+            if (health == 0)
+            {
+                GameStateHandler gameStateHandler = gameObject.GetComponent<GameStateHandler>();
+                gameStateHandler.RestartLevel();
+            }
         }
         else
         {

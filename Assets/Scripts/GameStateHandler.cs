@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GameStateHandler : MonoBehaviour
 {
@@ -22,6 +23,9 @@ public class GameStateHandler : MonoBehaviour
     public void UpdateDiamonds(int diamondsChange)
     {
         diamonds += diamondsChange;
+
+        HUD hud = gameObject.GetComponent<HUD>();
+        hud.UpdateDiamondsHUD(diamonds);
     }
 
     public void spawnAtSpawnPoint()
@@ -37,6 +41,17 @@ public class GameStateHandler : MonoBehaviour
     public void setSpawnPoint(SpawnPoint newSpawnPoint)
     {
         spawnPoint = newSpawnPoint;
+    }
+
+    public void EndLevel()
+    {
+        SceneManager.LoadScene("Level 2");
+    }
+
+    public void RestartLevel()
+    {
+        string currentSceneName = SceneManager.GetActiveScene().name;
+        SceneManager.LoadScene(currentSceneName);
     }
 
     private void OnRespawn()
