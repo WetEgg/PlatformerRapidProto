@@ -35,8 +35,6 @@ public class TimedPlatform : MonoBehaviour
             platformRespawnTimeCurrent = platformRespawnTime;
 
             platformDecaying = false;
-
-            print("Platform decayed");
         }
 
         if(platformRespawning)
@@ -51,8 +49,6 @@ public class TimedPlatform : MonoBehaviour
                 boxCollider2D.enabled = true;
 
                 platformRespawning = false;
-
-                print("Platform respawned");
             }
         }
     }
