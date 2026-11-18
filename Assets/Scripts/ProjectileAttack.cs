@@ -16,7 +16,7 @@ public class ProjectileAttack : MonoBehaviour
         {
             projectileAttackCooldown -= Time.deltaTime;
         }
-        else if(player != null)
+        else if(player != null && Vector3.Distance(player.transform.position, transform.position) > 3) //Don't fire projectile if the player is too close to enemy, avoids unfair projectile hits when jumping on enemy
         {
             FireProjectile();
         }

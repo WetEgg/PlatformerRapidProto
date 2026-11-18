@@ -14,8 +14,7 @@ public class Projectile : MonoBehaviour
 
     private void Start()
     {
-        moveDirection = (targetPosition - transform.position);
-        moveDirection = Vector3.Normalize(moveDirection);
+        moveDirection = Vector3.Normalize(targetPosition - transform.position);
     }
 
     private void Update()

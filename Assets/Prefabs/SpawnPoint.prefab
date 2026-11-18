@@ -83,7 +83,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -1491820349, guid: 1d755a41e8ff4a24ca3cd310c348e445, type: 3}
+  m_Sprite: {fileID: 1889478939, guid: 1d755a41e8ff4a24ca3cd310c348e445, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -107,6 +107,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnPoint
   spawnPointNumber: 0
+  final: 0
 --- !u!61 &8520234813337842629
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -68,7 +68,7 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 4
+  m_Radius: 8
 --- !u!114 &8008146712676494527
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -92,10 +92,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8628162618998240917}
+  - component: {fileID: 6324976762949252625}
   - component: {fileID: 5672711713768871311}
   - component: {fileID: 7020686854662673256}
   - component: {fileID: 6669317704536032953}
-  - component: {fileID: 6324976762949252625}
   m_Layer: 2
   m_Name: EnemyAir
   m_TagString: Untagged
@@ -122,6 +122,21 @@ Transform:
   - {fileID: 1148506728014777905}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6324976762949252625
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7413260115847960313}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3619ac44ba3b58f419610003cb8ba4f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  patrolPoints: []
+  movementSpeed: 5
+  scoreValue: 100
 --- !u!212 &5672711713768871311
 SpriteRenderer:
   serializedVersion: 3
@@ -169,7 +184,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 8791036200068452596, guid: c5bfe9432663e89488e8539dab5138eb, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -245,21 +260,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.1, y: 0.1}
   m_EdgeRadius: 0
---- !u!114 &6324976762949252625
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7413260115847960313}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3619ac44ba3b58f419610003cb8ba4f6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  patrolPoints: []
-  movementSpeed: 5
-  scoreValue: 100
 --- !u!1001 &1322944492960354659
 PrefabInstance:
   m_ObjectHideFlags: 0
