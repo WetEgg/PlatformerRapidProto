@@ -735,7 +735,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameStateHandler
   spawnPoint: {fileID: 0}
-  levelEndHUDPrefab: {fileID: 1551764479379387526, guid: 63af872854705614ba81c303ce853e13, type: 3}
+  levelEndHUDPrefab: {fileID: 8215938885524926917, guid: 3bc68d94c6163f248a060db40ea6909c, type: 3}
+  hudCanvas: {fileID: 8022381710396312626}
 --- !u!114 &-5700485832175451826
 MonoBehaviour:
   m_ObjectHideFlags: 0

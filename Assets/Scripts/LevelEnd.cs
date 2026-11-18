@@ -16,6 +16,8 @@ public class LevelEnd : MonoBehaviour
 
         scoreDisplayTXT.text = playerHUD.GetHUDScoreText();
         diamondsDisplayTXT.text = "Diamonds: " + playerHUD.GetHUDDiamondsText();
+
+        player.GetComponent<GameStateHandler>().hudCanvas.enabled = false;
     }
 
     public void StartNextLevel()

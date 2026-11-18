@@ -9,8 +9,11 @@ public class GameStateHandler : MonoBehaviour
 
     [SerializeField] private GameObject levelEndHUDPrefab;
 
+    [SerializeField] public Canvas hudCanvas;
+
     void Start()
     {
+        HUD hud = gameObject.GetComponent<HUD>();
         spawnAtSpawnPoint();
     }
 
