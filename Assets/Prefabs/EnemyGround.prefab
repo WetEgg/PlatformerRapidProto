@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 7020686854662673256}
   - component: {fileID: 6669317704536032953}
   - component: {fileID: 6324976762949252625}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: EnemyGround
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -175,6 +175,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   patrolPoints: []
   movementSpeed: 5
+  scoreValue: 100
 --- !u!1001 &947974836265195123
 PrefabInstance:
   m_ObjectHideFlags: 0

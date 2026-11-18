@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1148506728014777905}
   - component: {fileID: 287386365089726236}
   - component: {fileID: 8008146712676494527}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: ProjectileAttack
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -82,7 +82,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileAttack
   projectilePrefab: {fileID: 6241680378520072694, guid: 51d5cf32f9cb01341ace4a9d2afdd3cf, type: 3}
-  projectileSpeed: 5
   projectileAttackInterval: 2
 --- !u!1 &7413260115847960313
 GameObject:
@@ -97,7 +96,7 @@ GameObject:
   - component: {fileID: 7020686854662673256}
   - component: {fileID: 6669317704536032953}
   - component: {fileID: 6324976762949252625}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: EnemyAir
   m_TagString: Untagged
   m_Icon: {fileID: 0}

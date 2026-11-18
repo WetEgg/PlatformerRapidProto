@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3136582553837779580}
   - component: {fileID: 3445004031747846111}
   - component: {fileID: 6401989754634554675}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: JumpPad
   m_TagString: Untagged
   m_Icon: {fileID: 0}

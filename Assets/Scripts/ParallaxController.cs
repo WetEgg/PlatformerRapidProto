@@ -4,11 +4,13 @@ using UnityEngine.Tilemaps;
 public class ParallaxController : MonoBehaviour
 {
     private float length, startpos;
-    [SerializeField] public GameObject playerCamera;
+    private GameObject playerCamera;
     public float parallaxEffect;
 
     void Start()
     {
+        playerCamera = GameObject.Find("Main Camera");
+
         startpos = transform.position.x;
         length = GetComponent<TilemapRenderer>().bounds.size.x;
     }

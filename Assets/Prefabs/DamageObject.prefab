@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 5101110223759629746}
   - component: {fileID: 6498773614888202247}
   - component: {fileID: 5513099956335616262}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: DamageObject
   m_TagString: Untagged
   m_Icon: {fileID: 0}

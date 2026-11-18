@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 7020686854662673256}
   - component: {fileID: 6669317704536032953}
   - component: {fileID: 6324976762949252625}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: EnemyBase
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -110,6 +110,8 @@ MonoBehaviour:
   health: 0
   maxHealth: 1
   invulnerabilityTime: 1
+  invulnerabilityFlashingInterval: 0.1
+  spriteRenderer: {fileID: 0}
 --- !u!61 &6669317704536032953
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -170,3 +172,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   patrolPoints: []
   movementSpeed: 5
+  scoreValue: 100
