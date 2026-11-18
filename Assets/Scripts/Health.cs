@@ -94,7 +94,7 @@ public class Health : MonoBehaviour
 
     public void TakeDamage(int damage)
     {
-        if(isInvulnerable)
+        if(GetInvulnerable())
         {
             return;
         }

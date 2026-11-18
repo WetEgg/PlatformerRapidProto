@@ -3,9 +3,7 @@ using UnityEngine;
 public class DamageObject : MonoBehaviour
 {
     [SerializeField] int damage = 1;
-
-    [SerializeField] float bounceVelocityX = 0f;
-    [SerializeField] float bounceVelocityY = 1f;
+    [SerializeField] float bounceForce = 5f;
 
     [SerializeField] bool goToCheckpointOnDamage = false;
 
@@ -16,7 +14,7 @@ public class DamageObject : MonoBehaviour
             Health health = collision.GetComponent<Health>();
             health.TakeDamage(damage);
 
-            if(goToCheckpointOnDamage)
+            if (goToCheckpointOnDamage)
             {
                 GameStateHandler gameStateHandler = collision.GetComponent<GameStateHandler>();
                 gameStateHandler.spawnAtSpawnPoint();
@@ -24,8 +22,17 @@ public class DamageObject : MonoBehaviour
             else
             {
                 Rigidbody2D rb = collision.GetComponent<Rigidbody2D>();
-                rb.linearVelocityX = bounceVelocityX;
-                rb.linearVelocityY = bounceVelocityY;
+
+                Vector2 bounceDirection = new Vector2(collision.transform.position.x - transform.position.x, collision.transform.position.y - transform.position.y);
+                bounceDirection = Vector2.Normalize(bounceDirection) * bounceForce;
+
+                rb.linearVelocityX = bounceDirection.x;
+                rb.linearVelocityY = bounceDirection.y;
+
+                if (rb.linearVelocityY < 2.5)
+                {
+                    rb.linearVelocityY = 2.5f; //Add some extra upwards force to bounce back for head on collisions
+                }
             }
         }
     }
