@@ -8,8 +8,6 @@ public class MovingPlatform : MonoBehaviour
 
     [SerializeField] private float moveTime = 1f;
 
-    [SerializeField] private Rigidbody2D rigidbody;
-
     private float moveTimeCurrent = 0f;
 
     private void Start()
@@ -30,7 +28,7 @@ public class MovingPlatform : MonoBehaviour
 
         float currentLerp = (1 / moveTime) * moveTimeCurrent;
 
-        rigidbody.MovePosition(new Vector3(Mathf.Lerp(startPointCube.transform.position.x, endPointCube.transform.position.x, currentLerp), Mathf.Lerp(startPointCube.transform.position.y, endPointCube.transform.position.y, currentLerp), 0));
+        transform.position = new Vector3(Mathf.Lerp(startPointCube.transform.position.x, endPointCube.transform.position.x, currentLerp), Mathf.Lerp(startPointCube.transform.position.y, endPointCube.transform.position.y, currentLerp), 0);
         moveTimeCurrent += Time.deltaTime;
     }
 

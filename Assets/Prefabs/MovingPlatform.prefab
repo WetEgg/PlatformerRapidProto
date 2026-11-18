@@ -260,7 +260,6 @@ GameObject:
   - component: {fileID: 7755005848885173219}
   - component: {fileID: 3960290884755436899}
   - component: {fileID: 5808305903316076801}
-  - component: {fileID: 8445708592022082121}
   - component: {fileID: 8236340895709616225}
   - component: {fileID: 4660641182464905702}
   m_Layer: 0
@@ -361,34 +360,7 @@ MonoBehaviour:
   startPointCube: {fileID: 1847636879379995145}
   endPointCube: {fileID: 562129212706837674}
   moveTime: 1
-  rigidbody: {fileID: 8445708592022082121}
---- !u!50 &8445708592022082121
-Rigidbody2D:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7597925432836499016}
-  m_BodyType: 1
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 1
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 1
-  m_Constraints: 0
+  rigidbody: {fileID: 0}
 --- !u!61 &8236340895709616225
 BoxCollider2D:
   m_ObjectHideFlags: 0

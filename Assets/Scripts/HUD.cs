@@ -73,4 +73,14 @@ public class HUD : MonoBehaviour
     {
         diamondsText.text = ": " + diamonds;
     }
+
+    public string GetHUDScoreText()
+    {
+        return scoreText.text;
+    }
+
+    public string GetHUDDiamondsText()
+    {
+        return diamondsText.text;
+    }
 }

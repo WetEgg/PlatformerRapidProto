@@ -7,6 +7,8 @@ public class GameStateHandler : MonoBehaviour
 
     [SerializeField] private SpawnPoint spawnPoint;
 
+    [SerializeField] private GameObject levelEndHUDPrefab;
+
     void Start()
     {
         spawnAtSpawnPoint();
@@ -45,7 +47,14 @@ public class GameStateHandler : MonoBehaviour
 
     public void EndLevel()
     {
-        SceneManager.LoadScene("Level 2");
+        GameObject player = GameObject.Find("Player");
+        GameObject levelEndHUD = Instantiate(levelEndHUDPrefab, player.transform.position, Quaternion.identity);
+        levelEndHUD.transform.parent = player.transform;
+    }
+
+    public void LoadNextLevel()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
     }
 
     public void RestartLevel()
