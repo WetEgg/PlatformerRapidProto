@@ -1179,7 +1179,7 @@ PrefabInstance:
     - target: {fileID: -1308878440257150281, guid: dda2bf7a2ed9af9408ca6791910a8bcd, type: 3}
       propertyPath: spawnPoint
       value: 
-      objectReference: {fileID: 1009347979}
+      objectReference: {fileID: 681983865}
     - target: {fileID: -1308878440257150281, guid: dda2bf7a2ed9af9408ca6791910a8bcd, type: 3}
       propertyPath: levelEndHUDPrefab
       value: 
@@ -2247,6 +2247,17 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &681983865 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 340760577886774719, guid: a4ef22182b85b79449ec680c349aea06, type: 3}
+  m_PrefabInstance: {fileID: 262915781}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93f6b7553eb82f8488c7082bbaca3696, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnPoint
 --- !u!1001 &719176619
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -112912,17 +112923,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7935806045675258517, guid: 1b0e2416f15ba9045bd0bcaa42a9a3da, type: 3}
   m_PrefabInstance: {fileID: 174612093}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1009347979 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 340760577886774719, guid: a4ef22182b85b79449ec680c349aea06, type: 3}
-  m_PrefabInstance: {fileID: 2502868253233925294}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 93f6b7553eb82f8488c7082bbaca3696, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpawnPoint
 --- !u!1001 &1083081417
 PrefabInstance:
   m_ObjectHideFlags: 0
