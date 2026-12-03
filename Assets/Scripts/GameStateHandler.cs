@@ -69,6 +69,7 @@ public class GameStateHandler : MonoBehaviour
     private void OnRespawn()
     {
         spawnAtSpawnPoint();
-        print("respawning");
+        Health health = gameObject.GetComponent<Health>();
+        health.TakeDamage(1);
     }
 }

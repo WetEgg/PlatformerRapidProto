@@ -9,6 +9,12 @@ public class ProjectileAttack : MonoBehaviour
     private float projectileAttackCooldown = 0f;
 
     GameObject player;
+    CircleCollider2D circleCollider2D;
+
+    private void Awake()
+    {
+        circleCollider2D = gameObject.GetComponent<CircleCollider2D>();
+    }
 
     private void Update()
     {
@@ -16,7 +22,7 @@ public class ProjectileAttack : MonoBehaviour
         {
             projectileAttackCooldown -= Time.deltaTime;
         }
-        else if(player != null && Vector3.Distance(player.transform.position, transform.position) > 3) //Don't fire projectile if the player is too close to enemy, avoids unfair projectile hits when jumping on enemy
+        else if(player != null && Vector3.Distance(player.transform.position, transform.position) > circleCollider2D.radius * 0.4) //Don't fire projectile if the player is too close to enemy, avoids unfair projectile hits when jumping on enemy
         {
             FireProjectile();
         }

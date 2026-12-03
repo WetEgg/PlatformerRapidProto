@@ -9,7 +9,12 @@ public class JumpPad : MonoBehaviour
         if(collision.CompareTag("Player"))
         {
             Rigidbody2D rb = collision.GetComponent<Rigidbody2D>();
-            rb.linearVelocityY = jumpForce;
+
+            Vector2 bounceDirection = new Vector2(collision.transform.position.x - transform.position.x, collision.transform.position.y - transform.position.y);
+            bounceDirection = Vector2.Normalize(bounceDirection) * jumpForce;
+
+            rb.linearVelocityX = bounceDirection.x;
+            rb.linearVelocityY = bounceDirection.y;
         }
     }
 }

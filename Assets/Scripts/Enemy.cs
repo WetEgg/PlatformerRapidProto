@@ -13,11 +13,15 @@ public class Enemy : MonoBehaviour
 
     void Update()
     {
+        if(patrolPoints.Length == 0)
+        {
+            return;
+        }
+
         transform.position = Vector2.MoveTowards(transform.position, patrolPoints[patrolPointCurrent], movementSpeed * Time.deltaTime);
 
         if(transform.position == patrolPoints[patrolPointCurrent])
         {
-
             if((patrolPoints.Length - 1 == patrolPointCurrent && !reverseDirection) || (0 == patrolPointCurrent && reverseDirection))
             {
                 reverseDirection = reverseDirection ? false : true;
