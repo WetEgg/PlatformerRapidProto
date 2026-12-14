@@ -771,7 +771,8 @@ MonoBehaviour:
   maxHealth: 3
   invulnerabilityTime: 1
   invulnerabilityFlashingInterval: 0.1
-  spriteRenderer: {fileID: 7252790043818942380}
+  spriteRenderers:
+  - {fileID: 7252790043818942380}
 --- !u!1 &2406602007450203333
 GameObject:
   m_ObjectHideFlags: 0

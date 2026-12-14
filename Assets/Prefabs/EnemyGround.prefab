@@ -9,10 +9,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8628162618998240917}
+  - component: {fileID: 6324976762949252625}
   - component: {fileID: 5672711713768871311}
   - component: {fileID: 7020686854662673256}
   - component: {fileID: 6669317704536032953}
-  - component: {fileID: 6324976762949252625}
   m_Layer: 2
   m_Name: EnemyGround
   m_TagString: Untagged
@@ -38,6 +38,21 @@ Transform:
   - {fileID: 1921400971455079822}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6324976762949252625
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7413260115847960313}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3619ac44ba3b58f419610003cb8ba4f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  patrolPoints: []
+  movementSpeed: 5
+  scoreValue: 100
 --- !u!212 &5672711713768871311
 SpriteRenderer:
   serializedVersion: 3
@@ -114,7 +129,7 @@ MonoBehaviour:
   maxHealth: 1
   invulnerabilityTime: 1
   invulnerabilityFlashingInterval: 0.1
-  spriteRenderer: {fileID: 0}
+  spriteRenderers: []
 --- !u!61 &6669317704536032953
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -161,21 +176,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.1, y: 0.1}
   m_EdgeRadius: 0
---- !u!114 &6324976762949252625
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7413260115847960313}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3619ac44ba3b58f419610003cb8ba4f6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  patrolPoints: []
-  movementSpeed: 5
-  scoreValue: 100
 --- !u!1001 &947974836265195123
 PrefabInstance:
   m_ObjectHideFlags: 0

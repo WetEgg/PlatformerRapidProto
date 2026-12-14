@@ -79,7 +79,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
   m_Color: {r: 0.15686275, g: 0.15686275, b: 0.15686275, a: 1}
@@ -222,10 +222,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
   health: 0
-  maxHealth: 1
+  maxHealth: 2
   invulnerabilityTime: 1
   invulnerabilityFlashingInterval: 0.1
-  spriteRenderer: {fileID: 0}
+  spriteRenderers:
+  - {fileID: 5672711713768871311}
+  - {fileID: 4076335163028586021}
+  - {fileID: 3030740572686670934}
 --- !u!61 &6669317704536032953
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -351,7 +354,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
   m_Color: {r: 0.23137257, g: 0.2509804, b: 0.2509804, a: 1}

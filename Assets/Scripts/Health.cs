@@ -18,7 +18,7 @@ public class Health : MonoBehaviour
     [SerializeField] private float invulnerabilityFlashingInterval = 0.1f;
     private float invulnerabilityFlashingNextUpdate;
 
-    [SerializeField] SpriteRenderer spriteRenderer;
+    [SerializeField] SpriteRenderer[] spriteRenderers;
 
     private void Start()
     {
@@ -41,11 +41,14 @@ public class Health : MonoBehaviour
             {
                 invulnerabilityFlashingNextUpdate -= invulnerabilityFlashingInterval;
 
-                Color color = spriteRenderer.color;
-                color.a = invulnerabilityFlashing ? 1 : 0;
+                foreach (SpriteRenderer spriteRenderer in spriteRenderers)
+                {
+                    Color color = spriteRenderer.color;
+                    color.a = invulnerabilityFlashing ? 1 : 0;
 
-                spriteRenderer.enabled = invulnerabilityFlashing;
-                spriteRenderer.color = color;
+                    spriteRenderer.enabled = invulnerabilityFlashing;
+                    spriteRenderer.color = color;
+                }
 
                 invulnerabilityFlashing = invulnerabilityFlashing ? false : true;
             }
@@ -55,11 +58,14 @@ public class Health : MonoBehaviour
                 isInvulnerable = false;
                 invulnerabilityFlashing = false;
 
-                Color color = spriteRenderer.color;
-                color.a = 1;
+                foreach (SpriteRenderer spriteRenderer in spriteRenderers)
+                {
+                    Color color = spriteRenderer.color;
+                    color.a = 1;
 
-                spriteRenderer.enabled = true;
-                spriteRenderer.color = color;
+                    spriteRenderer.enabled = true;
+                    spriteRenderer.color = color;
+                }
             }
         }
     }
