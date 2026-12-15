@@ -1308743,7 +1308743,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2411869933957971792, guid: a4ef22182b85b79449ec680c349aea06, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.5
+      value: -4.5
       objectReference: {fileID: 0}
     - target: {fileID: 2411869933957971792, guid: a4ef22182b85b79449ec680c349aea06, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1308780,6 +1308780,10 @@ PrefabInstance:
     - target: {fileID: 4597131898378349728, guid: a4ef22182b85b79449ec680c349aea06, type: 3}
       propertyPath: m_Name
       value: SpawnPoint (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8520234813337842629, guid: a4ef22182b85b79449ec680c349aea06, type: 3}
+      propertyPath: m_Size.y
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 9208582029353682852, guid: a4ef22182b85b79449ec680c349aea06, type: 3}
       propertyPath: m_Enabled
@@ -1320740,6 +1320744,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a4ef22182b85b79449ec680c349aea06, type: 3}
+--- !u!114 &668382897 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 340760577886774719, guid: a4ef22182b85b79449ec680c349aea06, type: 3}
+  m_PrefabInstance: {fileID: 668382896}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93f6b7553eb82f8488c7082bbaca3696, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnPoint
 --- !u!1001 &681275046
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1322602,17 +1322617,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b6ab94a9ba3b74d4e864c20b437445aa, type: 3}
---- !u!114 &868142083 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 340760577886774719, guid: a4ef22182b85b79449ec680c349aea06, type: 3}
-  m_PrefabInstance: {fileID: 470345728}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 93f6b7553eb82f8488c7082bbaca3696, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpawnPoint
 --- !u!1001 &883985580
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1465161,7 +1465165,7 @@ PrefabInstance:
     - target: {fileID: -1308878440257150281, guid: dda2bf7a2ed9af9408ca6791910a8bcd, type: 3}
       propertyPath: spawnPoint
       value: 
-      objectReference: {fileID: 868142083}
+      objectReference: {fileID: 668382897}
     - target: {fileID: 1286873314720143387, guid: dda2bf7a2ed9af9408ca6791910a8bcd, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.5
