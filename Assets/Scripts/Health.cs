@@ -117,12 +117,19 @@ public class Health : MonoBehaviour
         if(gameObject.CompareTag("Player"))
         {
             HUD hud = gameObject.GetComponent<HUD>();
-            hud.UpdateHealthHUD(health);
-
+            
             if (health == 0)
             {
+                health = maxHealth;
                 GameStateHandler gameStateHandler = gameObject.GetComponent<GameStateHandler>();
-                gameStateHandler.RestartLevel();
+
+                gameStateHandler.UpdateScore(-1000);
+                gameStateHandler.SpawnAtSpawnPoint();
+                hud.UpdateHealthHUD(health);
+            }
+            else
+            {
+                hud.UpdateHealthHUD(health);
             }
         }
         else

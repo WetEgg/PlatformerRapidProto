@@ -16,9 +16,9 @@ public class SpawnPoint : MonoBehaviour
                 gameStateHandler.EndLevel();
             }
 
-            if (gameStateHandler.getSpawnPointNumber() < spawnPointNumber)
+            if (gameStateHandler.GetSpawnPointNumber() < spawnPointNumber)
             {
-                gameStateHandler.setSpawnPoint(this);
+                gameStateHandler.SetSpawnPoint(this);
             }
         }
     }

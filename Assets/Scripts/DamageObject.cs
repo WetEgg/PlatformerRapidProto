@@ -17,7 +17,7 @@ public class DamageObject : MonoBehaviour
             if (goToCheckpointOnDamage)
             {
                 GameStateHandler gameStateHandler = collision.GetComponent<GameStateHandler>();
-                gameStateHandler.spawnAtSpawnPoint();
+                gameStateHandler.SpawnAtSpawnPoint();
             }
             else
             {

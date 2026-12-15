@@ -14,12 +14,13 @@ public class GameStateHandler : MonoBehaviour
     void Start()
     {
         HUD hud = gameObject.GetComponent<HUD>();
-        spawnAtSpawnPoint();
+        SpawnAtSpawnPoint();
     }
 
     public void UpdateScore(int scoreChange) //Can pass positive or negative value to add or remove score
     {
         score += scoreChange;
+        score = (int) Mathf.Clamp(score, 0, Mathf.Infinity);
 
         HUD hud = gameObject.GetComponent<HUD>();
         hud.UpdateScoreHUD(score);
@@ -33,17 +34,17 @@ public class GameStateHandler : MonoBehaviour
         hud.UpdateDiamondsHUD(diamonds);
     }
 
-    public void spawnAtSpawnPoint()
+    public void SpawnAtSpawnPoint()
     {
         transform.position = spawnPoint.transform.position;
     }
 
-    public int getSpawnPointNumber()
+    public int GetSpawnPointNumber()
     {
         return spawnPoint.spawnPointNumber;
     }
 
-    public void setSpawnPoint(SpawnPoint newSpawnPoint)
+    public void SetSpawnPoint(SpawnPoint newSpawnPoint)
     {
         spawnPoint = newSpawnPoint;
     }
@@ -68,7 +69,7 @@ public class GameStateHandler : MonoBehaviour
 
     private void OnRespawn()
     {
-        spawnAtSpawnPoint();
+        SpawnAtSpawnPoint();
         Health health = gameObject.GetComponent<Health>();
         health.TakeDamage(1);
     }
