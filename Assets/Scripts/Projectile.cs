@@ -29,7 +29,6 @@ public class Projectile : MonoBehaviour
         }
 
         transform.position += (moveDirection * projectileSpeed) * Time.deltaTime;
-        Debug.DrawRay(transform.position, moveDirection, Color.red, 20f);
 
         if (Physics2D.Raycast(transform.position, moveDirection, 0.1f, LayerMask.GetMask("Default")))
         {
